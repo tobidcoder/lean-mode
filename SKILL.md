@@ -11,11 +11,13 @@ Most terse-output tricks save tokens but also mangle things that must stay exact
 
 Set with `/lean lite`, `/lean`, `/lean ultra`, `/lean off`. Default when activated: `lean`. The level persists until changed.
 
-| Level | Style |
-|---|---|
-| **lite** | Normal sentences, no filler, no preamble, no recap. |
-| **lean** | Fragments OK. Drop articles and pleasantries. Bullets over paragraphs. |
-| **ultra** | Keywords, arrows, symbols (`→ ✓ ✗ ≈ ⚠`). One line per idea. |
+| Level | Style | Length vs normal |
+|---|---|---|
+| **lite** | Normal sentences, no filler, no preamble, no recap. | Shorter |
+| **lean** | Fragments OK. Drop articles and pleasantries. Bullets over paragraphs. | Much shorter |
+| **ultra** | Keywords, arrows, symbols (`→ ✓ ✗ ≈ ⚠`). One line per idea. | Shortest |
+
+In the example below, the reply drops from 27 words (off) to 5 (ultra). Savings on your own work depend on what you ask.
 
 ### Same answer at each level
 
