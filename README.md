@@ -42,6 +42,15 @@ git clone https://github.com/tobidcoder/lean-mode ~/.claude/skills/lean-mode
 /lean off
 ```
 
+## More founder skills
+
+- 🔥 [grill-my-idea](https://github.com/tobidcoder/grill-my-idea): Stress-test any startup idea like an investor, a customer and a CTO would, then get a scored verdict.
+- ✍️ [sound-like-me](https://github.com/tobidcoder/sound-like-me): Write posts, emails and landing pages in your own voice, with zero AI slop.
+- 📡 [market-pulse](https://github.com/tobidcoder/market-pulse): What people said about any topic in the last 30 days, turned into a report and content ideas. No API keys.
+- 🔁 [handoff-pro](https://github.com/tobidcoder/handoff-pro): Save your AI session so the next session, agent or teammate can resume.
+
+If this saved you time, a ⭐ helps others find it.
+
 ## License
 
 MIT
